@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0b1220;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #0f172a;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.btn {
+  background: #38bdf8;
+  padding: 12px 25px;
+  color: #000;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.feature {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+}
+
+.blog-list, .post {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.blog-card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.blog-card a {
+  color: #38bdf8;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a;
+  margin-top: 40px;
+}
+/* ===== Affiliate Buttons ===== */
+.affiliate-box {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
+
+.affiliate-box p {
+  margin-bottom: 15px;
+  color: #cbd5e1;
+}
+
+.affiliate-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #000;
+  padding: 12px 22px;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.affiliate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.4);
+}
+
+.affiliate-note {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-top: 10px;
+}
